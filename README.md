@@ -68,5 +68,7 @@ Enforcement:
 Violation of this license (e.g., unauthorized modification or distribution) may result in reporting to relevant platforms (e.g., Nexus Mods, 7 Days to Die forums) and requests for removal of the offending content.
 For permission requests, collaboration inquiries, or support, contact TechFreq at [beacons.ai/techfreq].
 Note: All Mods are created for specific games (e.g., 7 Days to Die), and all rights to those games are reserved by their respective owners (e.g., The Fun Pimps Entertainment LLC for 7 Days to Die).
+
+
 Thank you for your undivided support & checking out this readme, checking out the nexus mods page, checking out my socials and or music. I very much appreciate it and hope it inspires you or others for a positive or a creative approach into modding or music creation. All The Love, In Good Fatih, God bless, have a wonderful day and thanks again for looking into this document/folder.
 
